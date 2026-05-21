@@ -1,0 +1,65 @@
+feature,importance
+S1_ActualPosition,1709.6
+Z1_ActualPosition,1250.6
+Z1_CommandPosition,927.4
+S1_CommandPosition,529.8
+X1_DCBusVoltage,511.6
+Z1_ActualVelocity,414.8
+S1_OutputCurrent,394.2
+M1_sequence_number,392.8
+Y1_OutputCurrent,377.0
+X1_OutputVoltage,329.4
+M1_CURRENT_FEEDRATE,319.6
+X1_ActualAcceleration,308.6
+X1_OutputCurrent,297.0
+X1_OutputPower,290.2
+Z1_ActualAcceleration,275.6
+S1_CurrentFeedback,257.4
+Z1_CommandVelocity,256.6
+Y1_DCBusVoltage,245.4
+err_Z1_ActualVelocity,222.6
+Y1_OutputVoltage,192.8
+S1_ActualAcceleration,186.6
+err_X1_CurrentFeedback,180.2
+Y1_OutputPower,177.6
+Y1_CurrentFeedback,156.0
+X1_CurrentFeedback,149.2
+Y1_ActualAcceleration,144.8
+X1_ActualVelocity,144.2
+S1_OutputPower,127.2
+err_X1_ActualVelocity,124.6
+S1_OutputVoltage,114.0
+S1_DCBusVoltage,111.4
+X1_ActualPosition,95.2
+proc_Layer 1 Up,91.0
+Y1_ActualPosition,78.2
+Y1_ActualVelocity,71.8
+err_Y1_ActualVelocity,61.4
+proc_Layer 2 Up,61.0
+S1_ActualVelocity,59.8
+Y1_CommandPosition,44.2
+err_S1_ActualVelocity,38.6
+proc_Layer 3 Up,32.6
+proc_Layer 3 Down,32.2
+X1_CommandPosition,26.8
+M1_CURRENT_PROGRAM_NUMBER,26.2
+proc_Layer 2 Down,23.8
+proc_Layer 1 Down,22.6
+X1_CommandAcceleration,19.0
+X1_CommandVelocity,14.4
+Y1_CommandVelocity,12.8
+S1_CommandAcceleration,12.4
+S1_CommandVelocity,5.4
+Y1_CommandAcceleration,2.0
+Z1_CommandAcceleration,1.4
+Z1_OutputCurrent,0.0
+Z1_DCBusVoltage,0.0
+Z1_CurrentFeedback,0.0
+Z1_OutputVoltage,0.0
+S1_SystemInertia,0.0
+err_X1_ActualPosition,0.0
+proc_End,0.0
+proc_Prep,0.0
+proc_Repositioning,0.0
+proc_Starting,0.0
+proc_end,0.0

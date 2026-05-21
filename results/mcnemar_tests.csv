@@ -1,0 +1,11 @@
+model_a,model_b,b,c,p_value,statistic
+S2_lgbm_smote_tomek,S2_lgbm_smote,29,15,0.05001639548564596,3.840909090909091
+S2_lgbm_smote_tomek,S2_lgbm_none,35,20,0.059058229090536485,3.5636363636363635
+S2_lgbm_smote_tomek,S2_lgbm_balanced,35,20,0.059058229090536485,3.5636363636363635
+S2_lgbm_smote_tomek,S2_lgbm_undersample,41,19,0.006706275607805567,7.35
+S2_lgbm_smote,S2_lgbm_none,19,18,1.0,0.0
+S2_lgbm_smote,S2_lgbm_balanced,19,18,1.0,0.0
+S2_lgbm_smote,S2_lgbm_undersample,27,19,0.3020282281097766,1.065217391304348
+S2_lgbm_none,S2_lgbm_balanced,0,0,1.0,0.0
+S2_lgbm_none,S2_lgbm_undersample,19,12,0.2811980995641793,1.1612903225806452
+S2_lgbm_balanced,S2_lgbm_undersample,19,12,0.2811980995641793,1.1612903225806452

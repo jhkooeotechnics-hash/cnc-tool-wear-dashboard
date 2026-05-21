@@ -1,0 +1,6 @@
+{
+  "best_experiment_id": "S2_lgbm_smote_tomek",
+  "f1_macro_bootstrap_mean": 0.9754292179404342,
+  "f1_macro_ci_lower": 0.9730662055189929,
+  "f1_macro_ci_upper": 0.9780613590354226
+}
